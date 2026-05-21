@@ -1,0 +1,5 @@
+# Set index.php as the default homepage
+DirectoryIndex index.php
+
+# Disable directory listing
+Options -Indexes
